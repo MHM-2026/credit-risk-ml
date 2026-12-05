@@ -1,0 +1,33 @@
+[
+  {
+    "modele": "Régression logistique",
+    "roc_auc": 0.872,
+    "recall": 0.782,
+    "precision": 0.539,
+    "f1": 0.638,
+    "meilleurs_params": {
+      "clf__C": 10
+    }
+  },
+  {
+    "modele": "Arbre de décision",
+    "roc_auc": 0.904,
+    "recall": 0.73,
+    "precision": 0.868,
+    "f1": 0.793,
+    "meilleurs_params": {
+      "clf__max_depth": 8
+    }
+  },
+  {
+    "modele": "Random forest",
+    "roc_auc": 0.937,
+    "recall": 0.754,
+    "precision": 0.903,
+    "f1": 0.822,
+    "meilleurs_params": {
+      "clf__max_depth": 20,
+      "clf__n_estimators": 400
+    }
+  }
+]
